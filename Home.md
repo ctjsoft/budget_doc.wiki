@@ -6,7 +6,7 @@ Welcome to the budget_doc wiki!
 
 目录  
 索引  
-预算综合管理产品介绍  
+[预算综合管理产品介绍](https://github.com/ctjsoft/budget_doc/wiki/1预算综合管理系统产品介绍)  
 滚动项目库管理  
 动态基础信息库管理  
 预算编制管理  
