@@ -7,11 +7,11 @@ Welcome to the budget_doc wiki!
 目录 
 === 
 #[预算综合管理产品介绍](https://github.com/ctjsoft/budget_doc/wiki/1预算综合管理系统产品介绍)  
-#滚动项目库管理
+#+滚动项目库管理
 ##方案介绍
 ##配置指南
 ##Q&A
-#动态基础信息库管理  
+#+动态基础信息库管理  
 #预算编制管理  
 #预算转指标  
 #预算调整管理  
