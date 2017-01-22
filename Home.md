@@ -4,7 +4,8 @@ Welcome to the budget_doc wiki!
 
 文档中的图片，可以按照[wiki中插入图片](https://help.github.com/articles/adding-images-to-wikis/)的方式进行挂接，图片可上传至本站的code区。
 
-目录  
+目录 
+=== 
 索引  
 [预算综合管理产品介绍](https://github.com/ctjsoft/budget_doc/wiki/1预算综合管理系统产品介绍)  
 滚动项目库管理  
