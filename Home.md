@@ -12,7 +12,7 @@ Welcome to the budget_doc wiki!
 ##配置指南
 ###[初始化配置]()
 ###功能配置
-####[项目申报]()
+####[项目申报](https://github.com/ctjsoft/budget_doc/wiki/项目申报功能)
 ####[项目变更]()
 ####[项目清理]()
 ####[项目配套]()
