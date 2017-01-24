@@ -2,7 +2,7 @@ Welcome to the budget_doc wiki!
 
 本站是财政预算管理系统的知识库，由大家共同编辑维护，请贡献你的力量。  
 
-文档中的图片，可以按照[wiki中插入图片](https://help.github.com/articles/adding-images-to-wikis/)的方式进行挂接，图片可上传至本站的code区。例子：[[https://github.com/ctjsoft/budget_doc/blob/master/img/416.png|alt=octocat]]
+文档中的图片，可以按照[wiki中插入图片](https://help.github.com/articles/adding-images-to-wikis/)的方式进行挂接，图片可上传至本站的code区。
 
 目录 
 === 
