@@ -22,7 +22,7 @@ Welcome to the budget_doc wiki!
 ##&nbsp;&nbsp;&nbsp;&nbsp;配置指南
 ##&nbsp;&nbsp;&nbsp;&nbsp;Q&A  
 #预算编制管理
-##&nbsp;&nbsp;&nbsp;&nbsp;方案介绍
+##&nbsp;&nbsp;&nbsp;&nbsp;[方案介绍](https://github.com/ctjsoft/budget_doc/wiki/预算编制管理方案)
 ##&nbsp;&nbsp;&nbsp;&nbsp;配置指南
 ##&nbsp;&nbsp;&nbsp;&nbsp;Q&A  
 #预算转指标
